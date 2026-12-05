@@ -4,9 +4,10 @@ A [herdr](https://herdr.dev) plugin that replaces `prefix+x` (close pane) with a
 confirmation popup whose keys you can configure. By default `enter` or `y`
 accepts and `esc` or `n` cancels.
 
-herdr's built-in close confirmation only accepts `Enter`, and that key is
-hardcoded. This plugin keeps the same behavior: it only asks when the pane is
-the workspace's last one, because closing it closes the workspace.
+I built this because I kept pressing `y` on herdr's close confirmation out of
+habit. herdr only accepts `Enter` there and has no setting to change the key.
+The plugin keeps herdr's behavior otherwise: it only asks when the pane is the
+workspace's last one, because closing it closes the workspace.
 
 ## Install
 
