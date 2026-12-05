@@ -1,0 +1,20 @@
+id = "confirm-close"
+name = "Confirm Close"
+version = "0.1.0"
+min_herdr_version = "0.9.5"
+description = "prefix+x close-pane with configurable confirm keys (default: enter/y accept, esc/n cancel)"
+platforms = ["linux", "macos"]
+
+[[actions]]
+id = "close-pane"
+title = "Close pane (configurable confirm)"
+contexts = ["global"]
+command = ["bash", "close-pane.sh"]
+
+[[panes]]
+id = "confirm"
+title = "Confirm close"
+placement = "popup"
+width = 64
+height = 8
+command = ["bash", "confirm.sh"]

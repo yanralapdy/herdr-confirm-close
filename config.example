@@ -1,0 +1,4 @@
+# Copy to "$(herdr plugin config-dir confirm-close)/config" to customise.
+# Space-separated key names: enter, esc, space, tab, or a single character.
+ACCEPT_KEYS="enter y"
+CANCEL_KEYS="esc n"
