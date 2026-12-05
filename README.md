@@ -13,6 +13,8 @@ workspace's last one, because closing it closes the workspace.
 
 ```bash
 herdr plugin install yanralapdy/herdr-confirm-close --yes
+# or pin a release
+herdr plugin install yanralapdy/herdr-confirm-close --ref v0.1.0 --yes
 ```
 
 Add this to `~/.config/herdr/config.toml`:
